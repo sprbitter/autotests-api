@@ -6,7 +6,7 @@ from jsonschema.validators import Draft202012Validator
 
 def validate_json_schema(instance: Any, schema: dict) -> None:
     """
-    Провверяет, соответствует ли JSON-объект (instance) заданой JSON-схеме (schema)
+    Проверяет, соответствует ли JSON-объект (instance) заданой JSON-схеме (schema)
 
     :param instance: JSON-данные, которые нужн проверить.
     :param schema: Ожидаемая JSON-схема.
